@@ -3,7 +3,7 @@
 
     <ion-header>
       <ion-toolbar>
-        <ion-title>Monitoreo de Claves</ion-title>
+        <ion-title>CLAVES</ion-title>
       </ion-toolbar>
     </ion-header>
 

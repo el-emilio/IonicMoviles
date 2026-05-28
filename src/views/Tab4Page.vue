@@ -2,7 +2,7 @@
   <ion-page>
     <ion-header>
       <ion-toolbar>
-        <ion-title>Mapa</ion-title>
+        <ion-title>UBICACIÓN DE CLAVES USADAS</ion-title>
       </ion-toolbar>
     </ion-header>
 

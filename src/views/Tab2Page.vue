@@ -3,7 +3,7 @@
 
     <ion-header>
       <ion-toolbar>
-        <ion-title>Usuarios</ion-title>
+        <ion-title>USUARIOS</ion-title>
       </ion-toolbar>
     </ion-header>
 

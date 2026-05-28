@@ -4,7 +4,7 @@
     <ion-header>
       <ion-toolbar>
         <ion-title>
-          Administrar contraseñas
+          AGREGAR CLAVES
         </ion-title>
       </ion-toolbar>
     </ion-header>
